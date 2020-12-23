@@ -28,3 +28,5 @@
 14. Da li želite dodati nazive Vaših privatnih računa na društvenim mrežama (instagram-facebook account, whatsapp broj itd.)?
 
 15. Da li biste naveli primjere već postojećih, ili dijelova postojećih aplikacija, koje biste predložili kao referencu pri izgradnji Vaše vlastite?
+
+16. Da li biste željeli da aplikacija sadrži neki vid prijave i registracije kako bismo sačuvali Vaše dokumente?
