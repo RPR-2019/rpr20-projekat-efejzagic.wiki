@@ -22,7 +22,8 @@
 
 12. Prilikom preuzimanja, pod kojim imenom biste željeli da Vaš dokument automatski bude pohranjen (npr. Ime_Prezime_CV.pdf)?
 
-13. Želite li da Vaš CV sadrži informaciju o Vašim jezičkim sposobnostima u vidu progress bara (slika kao prilog)
+13. Želite li da Vaš CV sadrži informaciju o Vašim jezičkim sposobnostima u vidu progress bara?
+    (slika - https://drive.google.com/file/d/1Xq8uGApyGa-eqc_zrgvvKTcQdcVwcI-M/view?usp=sharing)
 
 14. Da li želite dodati nazive Vaših privatnih računa na društvenim mrežama (instagram-facebook account, whatsapp broj itd.)?
 
